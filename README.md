@@ -1,7 +1,3 @@
-# UVM (variant 18) — stage 2
+# UVM (variant 18) — stage 3
 
-Machine code emission to binary file.
-
-```text
-python -m uvm.cli_asm examples/spec_tests.json out.bin -t
-```
+Interpreter, separate code/data memory, CSV dump.
