@@ -1,0 +1,23 @@
+[
+  {"op": "const", "value": 1},
+  {"op": "store", "addr": 0},
+  {"op": "const", "value": 2},
+  {"op": "store", "addr": 1},
+  {"op": "const", "value": 3},
+  {"op": "store", "addr": 2},
+  {"op": "const", "value": 1},
+  {"op": "store", "addr": 10},
+  {"op": "const", "value": 1},
+  {"op": "store", "addr": 11},
+  {"op": "const", "value": 2},
+  {"op": "store", "addr": 12},
+  {"op": "load", "addr": 0},
+  {"op": "shl", "addr": 10},
+  {"op": "store", "addr": 20},
+  {"op": "load", "addr": 1},
+  {"op": "shl", "addr": 11},
+  {"op": "store", "addr": 21},
+  {"op": "load", "addr": 2},
+  {"op": "shl", "addr": 12},
+  {"op": "store", "addr": 22}
+]

@@ -1,0 +1,8 @@
+[
+  {"op": "load", "addr": 0},
+  {"op": "store", "addr": 10},
+  {"op": "load", "addr": 1},
+  {"op": "store", "addr": 11},
+  {"op": "load", "addr": 2},
+  {"op": "store", "addr": 12}
+]

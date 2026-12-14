@@ -1,0 +1,7 @@
+[
+  {"op": "const", "value": 3},
+  {"op": "store", "addr": 20},
+  {"op": "const", "value": 5},
+  {"op": "shl", "addr": 20},
+  {"op": "store", "addr": 21}
+]

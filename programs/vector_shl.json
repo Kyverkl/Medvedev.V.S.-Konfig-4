@@ -1,0 +1,110 @@
+[
+  {
+    "op": "load",
+    "addr": 0
+  },
+  {
+    "op": "shl",
+    "addr": 10
+  },
+  {
+    "op": "store",
+    "addr": 20
+  },
+  {
+    "op": "load",
+    "addr": 1
+  },
+  {
+    "op": "shl",
+    "addr": 11
+  },
+  {
+    "op": "store",
+    "addr": 21
+  },
+  {
+    "op": "load",
+    "addr": 2
+  },
+  {
+    "op": "shl",
+    "addr": 12
+  },
+  {
+    "op": "store",
+    "addr": 22
+  },
+  {
+    "op": "load",
+    "addr": 3
+  },
+  {
+    "op": "shl",
+    "addr": 13
+  },
+  {
+    "op": "store",
+    "addr": 23
+  },
+  {
+    "op": "load",
+    "addr": 4
+  },
+  {
+    "op": "shl",
+    "addr": 14
+  },
+  {
+    "op": "store",
+    "addr": 24
+  },
+  {
+    "op": "load",
+    "addr": 5
+  },
+  {
+    "op": "shl",
+    "addr": 15
+  },
+  {
+    "op": "store",
+    "addr": 25
+  },
+  {
+    "op": "load",
+    "addr": 6
+  },
+  {
+    "op": "shl",
+    "addr": 16
+  },
+  {
+    "op": "store",
+    "addr": 26
+  },
+  {
+    "op": "load",
+    "addr": 7
+  },
+  {
+    "op": "shl",
+    "addr": 17
+  },
+  {
+    "op": "store",
+    "addr": 27
+  },
+  {
+    "op": "load",
+    "addr": 8
+  },
+  {
+    "op": "shl",
+    "addr": 18
+  },
+  {
+    "op": "store",
+    "addr": 28
+  }
+]
