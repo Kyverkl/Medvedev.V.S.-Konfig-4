@@ -1,3 +1,3 @@
-# UVM (variant 18) — stage 3
+# UVM (variant 18) — stage 4
 
-Interpreter, separate code/data memory, CSV dump.
+ALU: bitwise logical shift left (shl).

@@ -1,4 +1,4 @@
-"""Interpreter tests stage 3: const load store copy."""
+"""Interpreter tests including ALU shl (stage 4)."""
 
 from uvm.assembler import to_bytes, to_ir
 from uvm.vm import VirtualMachine
@@ -15,6 +15,18 @@ def test_const_store_load() -> None:
     vm.load_and_run(to_bytes(to_ir(source)))
     assert vm.acc == 42
     assert vm.data[5] == 42
+
+
+def test_shl() -> None:
+    source = [
+        {"op": "const", "value": 2},
+        {"op": "store", "addr": 0},
+        {"op": "const", "value": 7},
+        {"op": "shl", "addr": 0},
+    ]
+    vm = VirtualMachine()
+    vm.load_and_run(to_bytes(to_ir(source)))
+    assert vm.acc == 28
 
 
 def test_copy_array() -> None:
