@@ -1,7 +1,7 @@
-# UVM (variant 18) — stage 1
+# UVM (variant 18) — stage 2
 
-JSON assembler to intermediate representation.
+Machine code emission to binary file.
 
 ```text
-python -m uvm.cli_asm examples/spec_tests.json out.bin -t --ir
+python -m uvm.cli_asm examples/spec_tests.json out.bin -t
 ```
